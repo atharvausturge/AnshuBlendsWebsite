@@ -1,0 +1,7 @@
+{
+  "name": "anshublends-website",
+  "version": "1.0.0",
+  "description": "AnshuBlends barber website — static site with an embedded Google Calendar booking page",
+  "private": true,
+  "type": "module"
+}

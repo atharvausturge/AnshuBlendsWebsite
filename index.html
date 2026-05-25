@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AnshuBlends — Confidence Starts Here</title>
+    <meta
+      name="description"
+      content="AnshuBlends — clean cuts, sharp fades, and beard work in Budd Lake, NJ. Book your appointment online."
+    />
+    <meta property="og:title" content="AnshuBlends — Confidence Starts Here" />
+    <meta
+      property="og:description"
+      content="Clean cuts, sharp fades, and beard work in Budd Lake, NJ. Book online."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b0b0c" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0b0c'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='18' fill='%23e23b3b' text-anchor='middle' dominant-baseline='middle' font-weight='700'%3EA%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- ── Nav ─────────────────────────────────────────────────────────── -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="wordmark">
+          Anshu<span class="wordmark__accent">Blends</span>
+        </a>
+        <nav class="nav__links" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#offer">Offer</a>
+          <a href="#book">Book</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#book" class="btn btn--accent nav__cta" data-book>Book Now</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ── Hero ──────────────────────────────────────────────────────── -->
+      <section class="hero">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <p class="hero__eyebrow reveal" style="--d: 0">
+            <span class="dot"></span> Barber · Budd Lake, NJ
+          </p>
+          <h1 class="hero__title">
+            <span class="reveal" style="--d: 1">Confidence</span>
+            <span class="reveal" style="--d: 2">Starts <em>Here</em></span>
+          </h1>
+          <p class="hero__sub reveal" style="--d: 3">Crafted for Your Style</p>
+          <p class="hero__about reveal" style="--d: 4" id="hero-about"></p>
+          <div class="hero__actions reveal" style="--d: 5">
+            <a href="#book" class="btn btn--accent btn--lg" data-book>Book an appointment</a>
+            <a href="#services" class="btn btn--ghost btn--lg">View services</a>
+          </div>
+        </div>
+        <div class="hero__marquee reveal" style="--d: 6" aria-hidden="true">
+          <div class="hero__marquee-track">
+            <span>Fades</span><span>•</span><span>Trims</span><span>•</span>
+            <span>Beards</span><span>•</span><span>Line-ups</span><span>•</span>
+            <span>Fades</span><span>•</span><span>Trims</span><span>•</span>
+            <span>Beards</span><span>•</span><span>Line-ups</span><span>•</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Services ──────────────────────────────────────────────────── -->
+      <section class="section" id="services">
+        <div class="section__head">
+          <p class="kicker">01 — The Menu</p>
+          <h2 class="section__title">Services &amp; pricing</h2>
+        </div>
+        <div class="services" id="services-grid"></div>
+        <div class="addons" id="addons"></div>
+      </section>
+
+      <!-- ── Promise ───────────────────────────────────────────────────── -->
+      <section class="section section--tight" id="promise">
+        <div class="section__head">
+          <p class="kicker">02 — The Promise</p>
+          <h2 class="section__title">What I promise you</h2>
+        </div>
+        <div class="promise" id="promise-grid"></div>
+      </section>
+
+      <!-- ── Offer ─────────────────────────────────────────────────────── -->
+      <section class="offer" id="offer">
+        <div class="offer__inner">
+          <p class="kicker kicker--accent">Loyalty</p>
+          <h2 class="offer__headline" id="offer-headline"></h2>
+          <p class="offer__detail" id="offer-detail"></p>
+          <a href="#book" class="btn btn--accent" data-book>Claim it — book now</a>
+        </div>
+      </section>
+
+      <!-- ── Booking ───────────────────────────────────────────────────── -->
+      <section class="section" id="book">
+        <div class="section__head">
+          <p class="kicker">03 — Reserve</p>
+          <h2 class="section__title">Book an appointment</h2>
+          <p class="section__lede">
+            Pick a service and an open time below — it lands straight on the
+            calendar, instantly confirmed.
+          </p>
+        </div>
+        <div class="booking">
+          <iframe
+            id="booking-frame"
+            class="booking__frame"
+            title="Book an appointment with AnshuBlends"
+            loading="lazy"
+          ></iframe>
+          <p class="booking__fallback">
+            Booker not loading?
+            <a id="booking-link" target="_blank" rel="noopener">Open the booking page →</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ── Contact + Location ────────────────────────────────────────── -->
+      <section class="section" id="contact">
+        <div class="section__head">
+          <p class="kicker">04 — Say hello</p>
+          <h2 class="section__title">I'd love to hear from you</h2>
+        </div>
+        <div class="contact">
+          <div class="contact__details" id="contact-details"></div>
+          <div class="contact__map">
+            <iframe
+              id="map-frame"
+              title="Shop location map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <a href="#top" class="wordmark wordmark--sm">
+          Anshu<span class="wordmark__accent">Blends</span>
+        </a>
+        <p class="footer__hours" id="footer-hours"></p>
+        <p class="footer__copy">© <span id="year"></span> AnshuBlends. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/scripts/main.js"></script>
+  </body>
+</html>
