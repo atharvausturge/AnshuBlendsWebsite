@@ -41,12 +41,12 @@ export const config = {
     },
     {
       name: "Beards",
-      price: 17,
+      price: 10,
       description: "Beard lineup, beard trim, and beard shaping.",
     },
     {
       name: "Trimming",
-      price: 10,
+      price: 15,
       description: "Scissor trim, cleanup, and length reduction.",
     },
     {
